@@ -1,0 +1,11 @@
+node_modules
+db/*.db
+.env
+*.log
+.DS_Store
+*.sqlite
+npm-debug.log*
+.vscode
+.git
+.gitignore
+README.md

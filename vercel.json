@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "server.js", "use": "@vercel/node" },
+    { "src": "public/**/*", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/api/(.*)", "dest": "/server.js" },
+    { "src": "/(.*)", "dest": "/public/$1" }
+  ],
+  "env": {
+    "VERCEL": "1",
+    "ADMIN_EMAIL": "admin@mail.com",
+    "ADMIN_PASSWORD": "admin123",
+    "JWT_SECRET": "supersecret"
+  }
+}
